@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<app versionCode="177" versionName="5.0" apk="TrueFit-5.0.apk" size="168135038" sha256="b8a4eae358e57432754bb086502049e426e91038546a9345ec4ef8ba2e6bb0c7" date="2026-12-13">
-  <note>تحسين النطق في كل التطبيق، وتصحيح التاء المربوطة، وتحديث تلقائي.</note>
+<app versionCode="188" versionName="5.1" apk="TrueFit-5.1.apk" size="168139134" sha256="7da7d5a2034065f369c50dbfb4a5e929b143d0644c20e46c4fe6ea51e144e1c1" date="2026-12-14">
+  <note>إصلاح قص وصف البرنامج في شاشة الجلسة، وإصلاح تفعيل القارئ عند أول لمسة، وإضافة شرح إيماءات شاشة الجلسة في الدليل.</note>
 </app>
